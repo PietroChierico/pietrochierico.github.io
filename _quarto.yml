@@ -60,3 +60,6 @@ format:
     css: custom.css
     toc: true
     link-external-newwindow: true
+    include-in-header:
+      text: |
+        <script data-goatcounter="https://pietrochierico.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
