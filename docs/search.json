@@ -11,14 +11,21 @@
     "href": "projects.html",
     "title": "Open Source & Teaching",
     "section": "",
-    "text": "Designed and built end-to-end during my visiting PhD period at Khalifa University, for the CMHS Summer Internship Program 2026 (Biomedical Engineering & Biotechnology track).\nFive hands-on PPG projects — activity recognition, caffeine response, relaxation biofeedback, a voluntary-apnea SpO2 proxy, and live stress detection — with Arduino/ESP32 acquisition firmware, a 3D-printable sensor case, Python data-collection and machine-learning pipelines, and a no-hardware signal simulator.\nReleased open-source (MIT / CC BY 4.0) so any lab, course, or individual can build on it.\n\nView on GitHub Documentation"
+    "text": "A research web app that estimates heart rate without contact, from the face camera of a phone or laptop, and gives transparent access to the raw signals: RGB traces from three facial regions, six published pulse-extraction algorithms (POS, LGI, OMIT, GRGB, CHROM, GREEN), locked band-pass filters, a signal quality index, event markers and CSV export. Everything runs on the device and no video is stored. A technical white paper is in preparation.\n\n\n\n\n\n\nrPPG Lab on a laptop: live camera with the three regions of interest, heart rate, signal quality and filtered rPPG waveform.\n\n\n\n\n\n\n\nrPPG Lab on a phone.\n\n\n\n\n\n\nOpen the app Project page White paper (in preparation)\n\n© 2026 Pietro Chierico. All rights reserved."
+  },
+  {
+    "objectID": "projects.html#rppg-lab-remote-photoplethysmography-from-the-face-camera",
+    "href": "projects.html#rppg-lab-remote-photoplethysmography-from-the-face-camera",
+    "title": "Open Source & Teaching",
+    "section": "",
+    "text": "A research web app that estimates heart rate without contact, from the face camera of a phone or laptop, and gives transparent access to the raw signals: RGB traces from three facial regions, six published pulse-extraction algorithms (POS, LGI, OMIT, GRGB, CHROM, GREEN), locked band-pass filters, a signal quality index, event markers and CSV export. Everything runs on the device and no video is stored. A technical white paper is in preparation.\n\n\n\n\n\n\nrPPG Lab on a laptop: live camera with the three regions of interest, heart rate, signal quality and filtered rPPG waveform.\n\n\n\n\n\n\n\nrPPG Lab on a phone.\n\n\n\n\n\n\nOpen the app Project page White paper (in preparation)\n\n© 2026 Pietro Chierico. All rights reserved."
   },
   {
     "objectID": "projects.html#pulsecraft-ppg-an-open-photoplethysmography-teaching-kit",
     "href": "projects.html#pulsecraft-ppg-an-open-photoplethysmography-teaching-kit",
     "title": "Open Source & Teaching",
-    "section": "",
-    "text": "Designed and built end-to-end during my visiting PhD period at Khalifa University, for the CMHS Summer Internship Program 2026 (Biomedical Engineering & Biotechnology track).\nFive hands-on PPG projects — activity recognition, caffeine response, relaxation biofeedback, a voluntary-apnea SpO2 proxy, and live stress detection — with Arduino/ESP32 acquisition firmware, a 3D-printable sensor case, Python data-collection and machine-learning pipelines, and a no-hardware signal simulator.\nReleased open-source (MIT / CC BY 4.0) so any lab, course, or individual can build on it.\n\nView on GitHub Documentation"
+    "section": "PulseCraft PPG — an open photoplethysmography teaching kit",
+    "text": "PulseCraft PPG — an open photoplethysmography teaching kit\nDesigned and built end-to-end during my visiting PhD period at Khalifa University, for the CMHS Summer Internship Program 2026 (Biomedical Engineering & Biotechnology track).\nFive hands-on PPG projects — activity recognition, caffeine response, relaxation biofeedback, a voluntary-apnea SpO2 proxy, and live stress detection — with Arduino/ESP32 acquisition firmware, a 3D-printable sensor case, Python data-collection and machine-learning pipelines, and a no-hardware signal simulator.\nReleased open-source (MIT / CC BY 4.0) so any lab, course, or individual can build on it.\n\nView on GitHub Documentation"
   },
   {
     "objectID": "index.html",
