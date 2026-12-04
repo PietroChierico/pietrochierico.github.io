@@ -1,9 +1,31 @@
 ---
 title: "Open Source & Teaching"
 title-block-banner: false
-description: "PulseCraft PPG, an open-source photoplethysmography teaching kit by Pietro Chierico: Arduino/ESP32 firmware, 3D-printable case and Python ML pipelines."
+description: "Projects by Pietro Chierico: rPPG Lab, a research web app for remote photoplethysmography from the face camera, and PulseCraft PPG, an open-source photoplethysmography teaching kit."
 toc: false
 ---
+
+## rPPG Lab — remote photoplethysmography from the face camera
+
+A research web app that estimates heart rate **without contact**, from the face camera of a phone or
+laptop, and gives transparent access to the raw signals: RGB traces from three facial regions,
+six published pulse-extraction algorithms (POS, LGI, OMIT, GRGB, CHROM, GREEN), locked band-pass
+filters, a signal quality index, event markers and CSV export. Everything runs on the device and no
+video is stored. A technical white paper is **in preparation**.
+
+::: {layout="[[68,32]]"}
+![rPPG Lab on a laptop: live camera with the three regions of interest, heart rate, signal quality and filtered rPPG waveform.](https://pietrochierico.github.io/rppg-lab/assets/rppg-lab-desktop.webp){fig-alt="rPPG Lab desktop screenshot"}
+
+![rPPG Lab on a phone.](https://pietrochierico.github.io/rppg-lab/assets/rppg-lab-mobile.webp){fig-alt="rPPG Lab mobile screenshot"}
+:::
+
+::: {.link-buttons}
+[Open the app](https://pietrochierico.github.io/rppg-lab/app/)
+[Project page](https://pietrochierico.github.io/rppg-lab/)
+[White paper (in preparation)](https://pietrochierico.github.io/rppg-lab/#white-paper)
+:::
+
+© 2026 Pietro Chierico. All rights reserved.
 
 ## PulseCraft PPG — an open photoplethysmography teaching kit
 
