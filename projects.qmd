@@ -10,22 +10,19 @@ toc: false
 A research web app that estimates heart rate **without contact**, from the face camera of a phone or
 laptop, and gives transparent access to the raw signals: RGB traces from three facial regions,
 six published pulse-extraction algorithms (POS, LGI, OMIT, GRGB, CHROM, GREEN), locked band-pass
-filters, a signal quality index, event markers and CSV export. Everything runs on the device and no
-video is stored. A technical white paper is **in preparation**.
+filters, a signal quality index, a live spectrogram, event markers, CSV export and a printable
+session report. A Polar H10 chest strap can be recorded at the same time as a reference, and the
+report then adds agreement statistics and a Bland–Altman plot. Everything runs on the device and
+no video is stored. A technical white paper is **in preparation**.
 
-::: {layout="[[68,32]]"}
-![rPPG Lab on a laptop: live camera with the three regions of interest, heart rate, signal quality and filtered rPPG waveform.](https://pietrochierico.github.io/rppg-lab/assets/rppg-lab-desktop.webp){fig-alt="rPPG Lab desktop screenshot"}
-
-![rPPG Lab on a phone.](https://pietrochierico.github.io/rppg-lab/assets/rppg-lab-mobile.webp){fig-alt="rPPG Lab mobile screenshot"}
-:::
+![rPPG Lab during a recording with a synthetic test video (72 bpm): camera with the three regions of interest, heart rate and signal quality, the filtered pulse signal and the live spectrogram.](files/rppg-lab-app.webp){fig-alt="rPPG Lab screenshot: camera view with forehead and cheek regions, heart rate 72 bpm, signal quality 92, pulse waveform and spectrogram"}
 
 ::: {.link-buttons}
 [Open the app](https://pietrochierico.github.io/rppg-lab/app/)
-[Project page](https://pietrochierico.github.io/rppg-lab/)
-[White paper (in preparation)](https://pietrochierico.github.io/rppg-lab/#white-paper)
+[View on GitHub](https://github.com/PietroChierico/rppg-lab)
 :::
 
-© 2026 Pietro Chierico. All rights reserved.
+Open source under the GNU AGPL-3.0.
 
 ## PulseCraft PPG — an open photoplethysmography teaching kit
 
@@ -37,9 +34,22 @@ voluntary-apnea SpO~2~ proxy, and live stress detection — with Arduino/ESP32 a
 a 3D-printable sensor case, Python data-collection and machine-learning pipelines, and a
 no-hardware signal simulator.
 
+::: {layout-ncol=2}
+![Activity recognition](files/pulsecraft/pulsecraft-01-activity.webp){fig-alt="PulseCraft activity recognition project interface"}
+
+![Caffeine response](files/pulsecraft/pulsecraft-02-caffeine.webp){fig-alt="PulseCraft caffeine response project interface"}
+
+![Relaxation biofeedback](files/pulsecraft/pulsecraft-03-relaxation.webp){fig-alt="PulseCraft relaxation biofeedback project interface"}
+
+![Apnea and SpO~2~ proxy](files/pulsecraft/pulsecraft-04-apnea-spo2.webp){fig-alt="PulseCraft apnea and SpO2 proxy project interface"}
+
+![Stress detection](files/pulsecraft/pulsecraft-05-stress.webp){fig-alt="PulseCraft stress detection project interface"}
+:::
+
+Screenshots from the kit running on its built-in signal simulator.
+
 Released open-source (MIT / CC BY 4.0) so any lab, course, or individual can build on it.
 
 ::: {.link-buttons}
 [View on GitHub](https://github.com/PietroChierico/PulseCraft-PPG)
-[Documentation](https://pietrochierico.github.io/PulseCraft-PPG/)
 :::

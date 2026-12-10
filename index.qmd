@@ -63,14 +63,15 @@ Awarded for the paper:
 
 ## Latest
 
-**PulseCraft PPG — an open photoplethysmography teaching kit.** Designed and built during my
-visiting PhD period at Khalifa University for the CMHS Summer Internship Program 2026: five
-hands-on PPG projects (activity recognition, caffeine response, relaxation biofeedback, an
-apnea/SpO2 proxy, stress detection), with Arduino/ESP32 firmware, a 3D-printable sensor case,
-Python feature-extraction and ML pipelines, and a no-hardware signal simulator. Released
-open-source so any lab, course, or individual can build on it.
+**rPPG Lab — heart rate from the face camera, with the raw signals in plain sight.** A research
+web app for remote photoplethysmography that runs in the browser of a phone or laptop: raw RGB
+traces from three facial regions, six published pulse-extraction algorithms, locked band-pass
+filters, a signal quality index, a live spectrogram and a printable session report. It can record
+a Polar H10 chest strap at the same time as a reference. Open source under the GNU AGPL-3.0; a
+technical white paper is in preparation.
 
 ::: {.link-buttons}
-[View on GitHub](https://github.com/PietroChierico/PulseCraft-PPG)
-[Documentation](https://pietrochierico.github.io/PulseCraft-PPG/)
+[Open the app](https://pietrochierico.github.io/rppg-lab/app/)
+[View on GitHub](https://github.com/PietroChierico/rppg-lab)
+[All projects](projects.qmd)
 :::
