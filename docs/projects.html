@@ -81,13 +81,13 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="custom.css">
 <meta property="og:title" content="Open Source &amp; Teaching – Pietro Chierico">
 <meta property="og:description" content="Projects by Pietro Chierico: rPPG Lab, a research web app for remote photoplethysmography from the face camera, and PulseCraft PPG, an open-source photoplethysmography teaching kit.">
-<meta property="og:image" content="https://pietrochierico.github.io/files/profile.jpg">
+<meta property="og:image" content="https://pietrochierico.github.io/files/rppg-lab-app.webp">
 <meta property="og:site_name" content="Pietro Chierico">
-<meta property="og:image:height" content="360">
-<meta property="og:image:width" content="360">
+<meta property="og:image:alt" content="rPPG Lab screenshot: camera view with forehead and cheek regions, heart rate 72 bpm, signal quality 92, pulse waveform and spectrogram">
 <meta name="twitter:title" content="Open Source &amp; Teaching – Pietro Chierico">
 <meta name="twitter:description" content="Projects by Pietro Chierico: rPPG Lab, a research web app for remote photoplethysmography from the face camera, and PulseCraft PPG, an open-source photoplethysmography teaching kit.">
-<meta name="twitter:image" content="https://pietrochierico.github.io/files/profile.jpg">
+<meta name="twitter:image" content="https://pietrochierico.github.io/files/rppg-lab-app.webp">
+<meta name="twitter:image:alt" content="rPPG Lab screenshot: camera view with forehead and cheek regions, heart rate 72 bpm, signal quality 92, pulse waveform and spectrogram">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -189,39 +189,74 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="rppg-lab-remote-photoplethysmography-from-the-face-camera" class="level2">
 <h2 class="anchored" data-anchor-id="rppg-lab-remote-photoplethysmography-from-the-face-camera">rPPG Lab — remote photoplethysmography from the face camera</h2>
-<p>A research web app that estimates heart rate <strong>without contact</strong>, from the face camera of a phone or laptop, and gives transparent access to the raw signals: RGB traces from three facial regions, six published pulse-extraction algorithms (POS, LGI, OMIT, GRGB, CHROM, GREEN), locked band-pass filters, a signal quality index, event markers and CSV export. Everything runs on the device and no video is stored. A technical white paper is <strong>in preparation</strong>.</p>
-<div class="quarto-layout-panel" data-layout="[[68,32]]">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 68.0%;justify-content: flex-start;">
+<p>A research web app that estimates heart rate <strong>without contact</strong>, from the face camera of a phone or laptop, and gives transparent access to the raw signals: RGB traces from three facial regions, six published pulse-extraction algorithms (POS, LGI, OMIT, GRGB, CHROM, GREEN), locked band-pass filters, a signal quality index, a live spectrogram, event markers, CSV export and a printable session report. A Polar H10 chest strap can be recorded at the same time as a reference, and the report then adds agreement statistics and a Bland–Altman plot. Everything runs on the device and no video is stored. A technical white paper is <strong>in preparation</strong>.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://pietrochierico.github.io/rppg-lab/assets/rppg-lab-desktop.webp" class="img-fluid figure-img" alt="rPPG Lab desktop screenshot"></p>
-<figcaption>rPPG Lab on a laptop: live camera with the three regions of interest, heart rate, signal quality and filtered rPPG waveform.</figcaption>
+<p><img src="files/rppg-lab-app.webp" class="img-fluid figure-img" alt="rPPG Lab screenshot: camera view with forehead and cheek regions, heart rate 72 bpm, signal quality 92, pulse waveform and spectrogram"></p>
+<figcaption>rPPG Lab during a recording with a synthetic test video (72 bpm): camera with the three regions of interest, heart rate and signal quality, the filtered pulse signal and the live spectrogram.</figcaption>
 </figure>
-</div>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 32.0%;justify-content: flex-start;">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="https://pietrochierico.github.io/rppg-lab/assets/rppg-lab-mobile.webp" class="img-fluid figure-img" alt="rPPG Lab mobile screenshot"></p>
-<figcaption>rPPG Lab on a phone.</figcaption>
-</figure>
-</div>
-</div>
-</div>
 </div>
 <div class="link-buttons">
-<p><a href="https://pietrochierico.github.io/rppg-lab/app/">Open the app</a> <a href="https://pietrochierico.github.io/rppg-lab/">Project page</a> <a href="https://pietrochierico.github.io/rppg-lab/#white-paper">White paper (in preparation)</a></p>
+<p><a href="https://pietrochierico.github.io/rppg-lab/app/">Open the app</a> <a href="https://github.com/PietroChierico/rppg-lab">View on GitHub</a></p>
 </div>
-<p>© 2026 Pietro Chierico. All rights reserved.</p>
+<p>Open source under the GNU AGPL-3.0.</p>
 </section>
 <section id="pulsecraft-ppg-an-open-photoplethysmography-teaching-kit" class="level2">
 <h2 class="anchored" data-anchor-id="pulsecraft-ppg-an-open-photoplethysmography-teaching-kit">PulseCraft PPG — an open photoplethysmography teaching kit</h2>
 <p>Designed and built end-to-end during my visiting PhD period at <strong>Khalifa University</strong>, for the CMHS Summer Internship Program 2026 (Biomedical Engineering &amp; Biotechnology track).</p>
 <p>Five hands-on PPG projects — activity recognition, caffeine response, relaxation biofeedback, a voluntary-apnea SpO<sub>2</sub> proxy, and live stress detection — with Arduino/ESP32 acquisition firmware, a 3D-printable sensor case, Python data-collection and machine-learning pipelines, and a no-hardware signal simulator.</p>
+<div class="quarto-layout-panel" data-layout-ncol="2">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="files/pulsecraft/pulsecraft-01-activity.webp" class="img-fluid figure-img" alt="PulseCraft activity recognition project interface"></p>
+<figcaption>Activity recognition</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="files/pulsecraft/pulsecraft-02-caffeine.webp" class="img-fluid figure-img" alt="PulseCraft caffeine response project interface"></p>
+<figcaption>Caffeine response</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="files/pulsecraft/pulsecraft-03-relaxation.webp" class="img-fluid figure-img" alt="PulseCraft relaxation biofeedback project interface"></p>
+<figcaption>Relaxation biofeedback</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="files/pulsecraft/pulsecraft-04-apnea-spo2.webp" class="img-fluid figure-img" alt="PulseCraft apnea and SpO2 proxy project interface"></p>
+<figcaption>Apnea and SpO<sub>2</sub> proxy</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="files/pulsecraft/pulsecraft-05-stress.webp" class="img-fluid figure-img" alt="PulseCraft stress detection project interface"></p>
+<figcaption>Stress detection</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<p>Screenshots from the kit running on its built-in signal simulator.</p>
 <p>Released open-source (MIT / CC BY 4.0) so any lab, course, or individual can build on it.</p>
 <div class="link-buttons">
-<p><a href="https://github.com/PietroChierico/PulseCraft-PPG">View on GitHub</a> <a href="https://pietrochierico.github.io/PulseCraft-PPG/">Documentation</a></p>
+<p><a href="https://github.com/PietroChierico/PulseCraft-PPG">View on GitHub</a></p>
 </div>
 
 
