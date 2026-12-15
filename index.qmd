@@ -63,12 +63,12 @@ Awarded for the paper:
 
 ## Latest
 
-**rPPG Lab — heart rate from the face camera, with the raw signals in plain sight.** A research
+**rPPG Lab — heart rate from the face camera, with the raw signals in plain sight** *(work in progress)*. A research
 web app for remote photoplethysmography that runs in the browser of a phone or laptop: raw RGB
 traces from three facial regions, six published pulse-extraction algorithms, locked band-pass
 filters, a signal quality index, a live spectrogram and a printable session report. It can record
-a Polar H10 chest strap at the same time as a reference. Open source under the GNU AGPL-3.0; a
-technical white paper is in preparation.
+a Polar H10 chest strap at the same time as a reference. Open source under the GNU AGPL-3.0. Early preview, not yet
+validated; a technical white paper is in preparation.
 
 ::: {.link-buttons}
 [Open the app](https://pietrochierico.github.io/rppg-lab/app/)

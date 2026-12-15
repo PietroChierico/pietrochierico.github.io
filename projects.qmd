@@ -7,6 +7,10 @@ toc: false
 
 ## rPPG Lab — remote photoplethysmography from the face camera
 
+::: {.callout-note}
+**Work in progress.** Early preview, not yet validated: features and results may change before the white paper.
+:::
+
 A research web app that estimates heart rate **without contact**, from the face camera of a phone or
 laptop, and gives transparent access to the raw signals: RGB traces from three facial regions,
 six published pulse-extraction algorithms (POS, LGI, OMIT, GRGB, CHROM, GREEN), locked band-pass
